@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "code-runner.executorMap": {
+        "java": "clear && cd \"$workspaceRoot\" && sourceFile=\"$dir$fileName\" && javac -d bin \"$sourceFile\" && relativePath=\"${sourceFile#\"$workspaceRoot/src/\"}\" && className=\"${relativePath%.java}\" && className=\"${className//\\//.}\" && java -cp bin \"$className\" && echo"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.showExecutionMessage": false
+}
