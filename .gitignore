@@ -1,5 +1,7 @@
 cat << 'EOF' > .gitignore
 **/bin/
+*.class
 **/.vscode/
+
 sessao*/README.md
 EOF
